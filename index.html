@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Template</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="invoice-container">
+        <!-- Header Section -->
+        <div class="invoice-header">
+            <div class="company-logo">
+                <img src="./assets/rra.jpeg" style="width:140px; height:140px; object-fit: contain;" alt="RRA Logo"/>
+            </div>
+            
+            <div class="company-info">
+                <h2>Company Logo, if any</h2>
+                <div class="company-address">
+                    <p>COMPANY ADDRESS</p>
+                    <p>KICUKIRO KABEZA KIGALI CITY</p>
+                    <p>TEL: EMAIL: TIN:</p>
+                </div>
+            </div>
+            
+            <div class="quality-badge">
+                <div class="badge-circle">
+                    <img src="./assets/image1.jpeg" style="width:140px; height:140px; object-fit: contain;" alt="Quality Badge"/>
+                </div>
+            </div>
+        </div>
+
+        <!-- Invoice Details Section -->
+        <div class="invoice-details">
+            <div class="invoice-to">
+                <h3>INVOICE TO</h3>
+                <div class="client-info">
+                    <p>TIN: Client Tin</p>
+                    <p>NAME: Client name</p>
+                    <p>PHONE:</p>
+                </div>
+            </div>
+            
+            <div class="invoice-number">
+                <div class="invoice-box">
+                    <p>INVOICE NO: 22</p>
+                    <p>Date: 11/03/2024 Time: 13:00:03</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Invoice Table -->
+        <div class="invoice-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Item code</th>
+                        <th>Item Description</th>
+                        <th>Qty</th>
+                        <th>Tax</th>
+                        <th>Unit Price</th>
+                        <th>Total Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>RWANTPNO000001</td>
+                        <td>TRANSPORT SERVICES</td>
+                        <td>2.00</td>
+                        <td>A</td>
+                        <td>2000.00</td>
+                        <td>4000.00</td>
+                    </tr>
+                  
+                  
+
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Footer Section -->
+        <div class="invoice-footer">
+            <div class="sdc-info">
+                <h4>SDC INFORMATION</h4>
+                <p>Date: 11/03/2024 Time: 13:00:03</p>
+                <p>SDC ID:</p>
+                <p>RECEIPT NUMBER: 22/22 (NS)</p>
+                <p>Internal Data: YKZZ-DZRT-SPLC-YLCA-LRHN-BZDM-GM</p>
+                <p>Receipt Signature: ZPKR-TGGD-SDDG-TZBM</p>
+                
+                <div class="receipt-section">
+                    <p>RECEIPT NUMBER: 22</p>
+                    <p>Date: 11/03/2024 Time: 13:00:03</p>
+                    <p>MRC: WIS000045236</p>
+                </div>
+                
+                <div class="version-info">
+                    <p>CIS VERSION Powered by RRA VSDC EBM2.1</p>
+                </div>
+            </div>
+            
+            <div class="right-column">
+                <div class="qr-code">
+                    <div class="qr-placeholder"></div>
+                </div>
+                
+                <table class="totals-table">
+                    <tr>
+                        <td>Total Rwf</td>
+                        <td>4000.00</td>
+                    </tr>
+                    <tr>
+                        <td>Total A-EX</td>
+                        <td>4000.00</td>
+                    </tr>
+                    <tr>
+                        <td>Total Tax</td>
+                        <td>0.00</td>
+                    </tr>
+                    <tr class="highlight-row">
+                        <td>CASH</td>
+                        <td>4000.00</td>
+                    </tr>
+                    <tr>
+                        <td>Items number</td>
+                        <td>1</td>
+                    </tr>
+                    <tr class="final-row">
+                        <td>Payment Mode</td>
+                        <td>CASH</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
